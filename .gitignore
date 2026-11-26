@@ -1,0 +1,9 @@
+﻿venv/
+salida/
+__pycache__/
+*.mp4
+*.wav
+*.mp3
+*.onnx
+*.safetensors
+.setup_ok

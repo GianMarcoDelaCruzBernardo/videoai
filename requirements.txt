@@ -1,0 +1,8 @@
+﻿diffusers
+transformers
+accelerate
+faster-whisper
+edge-tts
+piper-tts
+# torch y torchvision se instalan aparte con CUDA 12.6:
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126
